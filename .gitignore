@@ -3,3 +3,10 @@
 __pycache__/
 data/
 reports/
+
+.env
+venv/
+.venv/
+__pycache__/
+node_modules/
+*.log
